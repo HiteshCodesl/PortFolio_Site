@@ -264,20 +264,20 @@ function App() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 md:grid-cols-2 gap-8 mx-20">
+          <div className="grid lg:grid-cols-2 md:grid-cols-2 gap-8  sm:grid-cols-1 md:mx-20 ">
             {projects.map((project, index) => (
               <div
                 key={index}
-                className="group glass rounded-xl overflow-hidden border border-white/10 hover:border-white/20 transition-all duration-500 hover-lift max-w-sm "
+                className="group glass rounded-xl overflow-hidden border border-white/10 hover:border-white/20 transition-all duration-500 hover-lift max-w-sm"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="aspect-square overflow-hidden h-56 w-96">
+                <div className="aspect-square overflow-hidden h-56 w-90">
                   <Image
-                    width={550}
+                    width={650}
                     height={350}
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700"
                   />
                 </div>
                 <div className="p-5">
