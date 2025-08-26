@@ -222,10 +222,12 @@ function App() {
                 View Projects
                 <ChevronDown size={18} className="group-hover:translate-y-1 transition-transform duration-300" />
               </button>
+              <a href="/Resume-fullstackdevloper2.pdf" download={'hitesh-Navare-cv.pdf'}>
               <button className="flex items-center gap-2 px-6 py-3 sm:px-8 sm:py-4 border-2 border-white/20 hover:border-white/40 rounded-xl font-semibold hover:bg-white/5 transition-all duration-300 text-sm sm:text-base magnetic">
                 <Download size={18} />
                 Download Resume
               </button>
+              </a>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-6 max-w-xl">
@@ -264,7 +266,7 @@ function App() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 md:grid-cols-2 gap-8  sm:grid-cols-1 md:mx-20 ">
+          <div className="grid lg:grid-cols-2 md:grid-cols-2 gap-8  sm:grid-cols-1 mx-1 md:mx-20 ">
             {projects.map((project, index) => (
               <div
                 key={index}
