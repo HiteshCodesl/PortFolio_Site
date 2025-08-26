@@ -1,6 +1,7 @@
 "use client"
 import React, { useState, useEffect } from 'react';
 import { Github, Linkedin, Twitter, ExternalLink, Mail, Phone, MapPin, ChevronDown, Menu, X, Download, Eye, Star, GitBranch, Send, Code, Database, Server, Palette } from 'lucide-react';
+import Image from 'next/image';
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -50,40 +51,36 @@ function App() {
 
   const projects = [
     {
-      title: "E-Commerce Platform",
-      description: "Full-stack e-commerce solution with payment integration, inventory management, and comprehensive admin dashboard with real-time analytics.",
-      tech: ["Next.js", "Node.js", "PostgreSQL", "Stripe", "Redis"],
-      github: "https://github.com/hitesh/ecommerce-platform",
-      demo: "https://ecommerce-demo.vercel.app",
-      image: "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=800",
-      stats: { stars: 342, forks: 89, commits: 156 }
+      title: "MEDIECHO AI",
+      description: "Medical voice consultation with ai agents doctors and created a realtime report based on the conversatation.",
+      tech: ["Next.js", "prisma", "PostgreSQL", "Vapi", "Openai"],
+      github: "https://github.com/HiteshCodesl/MediEcho_AI",
+      demo: "https://medi-echo-ai-tfb9.vercel.app/",
+      image: '/Medical.png',
     },
     {
-      title: "Task Management System",
-      description: "Collaborative project management platform with real-time updates, team collaboration tools, and advanced progress tracking capabilities.",
-      tech: ["React", "Express", "Prisma", "Socket.io", "AWS"],
-      github: "https://github.com/hitesh/task-manager",
-      demo: "https://taskmanager-demo.vercel.app",
-      image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800",
-      stats: { stars: 198, forks: 45, commits: 203 }
+      title: "PREPNEXT",
+      description: "AI interview preparation platform where you can take interview and anlayze your resume",
+      tech: ["Next.js", "Prisma", "Postgres", "Vapi", "Gemini"],
+      github: "https://github.com/HiteshCodesl/PrepNext_AI",
+      demo: "https://prep-next-ai.vercel.app/",
+      image: '/Interview.png',
     },
     {
-      title: "Social Media Dashboard",
-      description: "Advanced analytics dashboard for social media management with data visualization, automated reporting, and multi-platform integration.",
-      tech: ["Next.js", "TypeScript", "Chart.js", "MongoDB", "Docker"],
-      github: "https://github.com/hitesh/social-dashboard",
-      demo: "https://social-dashboard-demo.vercel.app",
-      image: "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
-      stats: { stars: 456, forks: 112, commits: 298 }
+      title: "SHORTLY-AI",
+      description: "Create AI powered short video with gemini and replicate-AI and assembly-ai.",
+      tech: ["Next.js", "TypeScript", "Prisma", "Replicate", "assembly-ai"],
+      github: "https://github.com/HiteshCodesl/ShortlyAi",
+      demo: "https://shortly-ai-wc8p.vercel.app/",
+      image: '/ShortlyAI.png',
     },
     {
-      title: "Real Estate Platform",
-      description: "Comprehensive property listing platform with advanced search filters, virtual tours, mortgage calculator, and agent management system.",
-      tech: ["React", "Node.js", "PostgreSQL", "AWS", "Mapbox"],
-      github: "https://github.com/hitesh/real-estate",
-      demo: "https://realestate-demo.vercel.app",
-      image: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=800",
-      stats: { stars: 287, forks: 67, commits: 189 }
+      title: "COLLABOARD",
+      description: "A Collabarative board where you can draw-shapes and collabarates on a canvas",
+      tech: ["Next.js", "Prisma", "PostgreSQL", "WS"],
+      github: "https://github.com/HiteshCodesl/CollabBoard",
+      demo: "https://collab-board-excalidraw-5cq7.vercel.app/",
+      image: '/Collabboard.png',
     },
   ];
 
@@ -267,7 +264,7 @@ function App() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
+          <div className="grid lg:grid-cols-2 md:grid-cols-2 gap-8 mx-20">
             {projects.map((project, index) => (
               <div
                 key={index}
@@ -275,7 +272,9 @@ function App() {
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className="aspect-square overflow-hidden h-56 w-96">
-                  <img
+                  <Image
+                    width={550}
+                    height={350}
                     src={project.image}
                     alt={project.title}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
@@ -284,16 +283,6 @@ function App() {
                 <div className="p-5">
                   <div className="flex items-start justify-between mb-4">
                     <h3 className="text-xl font-bold leading-tight">{project.title}</h3>
-                    <div className="flex items-center gap-4 text-xs text-gray-400">
-                      <div className="flex items-center gap-1">
-                        <Star size={14} />
-                        {project.stats.stars}
-                      </div>
-                      <div className="flex items-center gap-1">
-                        <GitBranch size={14} />
-                        {project.stats.forks}
-                      </div>
-                    </div>
                   </div>
                   
                   <p className="text-gray-300 mb-4 leading-relaxed text-sm line-clamp-2">{project.description}</p>
